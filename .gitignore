@@ -1,0 +1,18 @@
+# Terraform working directories and dependency locks belong to root configurations, not reusable modules.
+**/.terraform/*
+.terraform.lock.hcl
+
+# Terraform state and local overrides.
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI configuration.
+.terraformrc
+terraform.rc
