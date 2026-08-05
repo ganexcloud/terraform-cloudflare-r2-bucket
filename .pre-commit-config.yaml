@@ -25,6 +25,7 @@ repos:
         exclude: README.md
       - id: check-added-large-files
       - id: detect-aws-credentials
+        args: [--allow-missing-credentials]
   - repo: local
     hooks:
       - id: terraform-docs
